@@ -19,7 +19,6 @@
     * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * Docker
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-        - [symfony-docker](https://github.com/dunglas/symfony-docker)
 * Linux
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
 

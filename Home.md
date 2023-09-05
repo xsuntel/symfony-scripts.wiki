@@ -17,6 +17,7 @@
 
 * AWS (Amazon Web Services)
     * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+    * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 * Docker
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 * Linux

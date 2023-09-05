@@ -1,4 +1,4 @@
-# XSUN
+# Developer
 
 
 ### Project
@@ -39,9 +39,3 @@
 * [SecureCRT](https://www.vandyke.com/products/securecrt/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm)
 * [Parallels](https://www.parallels.com)
-
-----
-
-## Reference
-
-### Books

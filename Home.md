@@ -1,7 +1,7 @@
 # XSUN
 
 
-### System
+### Project
 
   * Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/)
@@ -13,7 +13,7 @@
   * Server
     * [Nginx](https://nginx.org/en/download.html)
 
-### Server
+### Scripts
 
 * AWS (Amazon Web Services)
     * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
@@ -22,6 +22,8 @@
         - [symfony-docker](https://github.com/dunglas/symfony-docker)
 * Linux
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
+
+### Services
 * Webmaster
     * Google
         * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)
@@ -33,7 +35,11 @@
         * [API Console](https://developers.kakao.com)
 
 ### Tools
+
+* [StarUML](https://staruml.io/)
+* [SecureCRT](https://www.vandyke.com/products/securecrt/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm)
+* [Parallels](https://www.parallels.com)
 
 ----
 

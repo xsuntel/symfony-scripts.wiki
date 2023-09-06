@@ -1,8 +1,8 @@
-# Dev Environment
+# XSUN
 
-## MacOS
+## Dev Environment
 
-### Macbook Air 15
+### MacOS - Macbook Air 15
 * [Product](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     * Hardware
         - Core   : 8

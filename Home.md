@@ -20,6 +20,8 @@
     * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 * Docker
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+        * Books
+            * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
 * Linux
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
 

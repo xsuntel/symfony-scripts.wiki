@@ -6,7 +6,9 @@
   * Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/)
         * Books
-            * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
+            * [백엔드 프로그래밍을 위한 PHP & MySQL](https://product.kyobobook.co.kr/detail/S000201400072)
+            * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)
+            * [쉽게 배워 바로 써먹는 디자인 패턴](https://product.kyobobook.co.kr/detail/S000001810304)
     * [Node](https://nodejs.org/)
         * Books
             * [만들면서 이해하는 ECMAScript 6](https://product.kyobobook.co.kr/detail/S000001870192)
@@ -33,6 +35,7 @@
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
         * Books
             * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
+            * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
 
 ### Services
 * Webmaster

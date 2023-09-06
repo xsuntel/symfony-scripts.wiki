@@ -1,5 +1,5 @@
 
-### Laptop
+### MacOS
 * [Macbook Air 15 inch (M2)](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     * Hardware
         - Core   : 8

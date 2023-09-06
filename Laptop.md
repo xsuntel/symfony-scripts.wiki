@@ -1,6 +1,7 @@
+# MacOS
 
-### MacOS
-* [Macbook Air 15 inch (M2)](https://www.apple.com/kr/shop/buy-mac/macbook-air)
+### Macbook Air 15
+* [Product](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     * Hardware
         - Core   : 8
         - Memory : 16 GB

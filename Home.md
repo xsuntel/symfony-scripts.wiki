@@ -50,7 +50,7 @@
 * [SecureCRT](https://www.vandyke.com/products/securecrt/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm)
 * [Parallels](https://www.parallels.com)
-    * Macbook Air 15 inch (M2)
+    * [Macbook Air 15 inch (M2)](https://www.apple.com/kr/shop/buy-mac/macbook-air)
         * Hardware
             - Core   : 8
             - Memory : 16 GB

@@ -5,14 +5,21 @@
 
   * Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/)
+        * Books
+            * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
     * [Node](https://nodejs.org/)
+        * Books
+            * [만들면서 이해하는 ECMAScript 6](https://product.kyobobook.co.kr/detail/S000001870192)
   * Cache
     * [Redis](https://redis.io/)
+        * Books
+            * [빅데이터 저장 및 분석을 위한 NoSQL & Redis](https://product.kyobobook.co.kr/detail/S000001594159)
   * Database
     * [PostgreSQL](https://www.mysql.com/docs/)
   * Server
     * [Nginx](https://nginx.org/en/download.html)
-
+        * Books
+            * [Nginx HTTP 서버](https://product.kyobobook.co.kr/detail/S000001804909)
 ### Scripts
 
 * AWS (Amazon Web Services)
@@ -24,6 +31,8 @@
             * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
 * Linux
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
+        * Books
+            * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
 
 ### Services
 * Webmaster

@@ -35,7 +35,7 @@
 
 ## UX Design
 * [Bootstrap](https://getbootstrap.com)
-    * Themes
+    * [Themes](https://themes.getbootstrap.com)
         * Corporate
             * [Front – Multipurpose Responsive Template](https://themes.getbootstrap.com/product/front-multipurpose-responsive-template/)
         * Dashboard

@@ -1,9 +1,9 @@
 21C 창의성이 경쟁력이다.
 
 ## Application
-* Web
+* Web    - Public Data
   * [XSUN.KR](https://xsun.kr)
-* Mobile
+* Mobile - Public Data
   * [한강공원](https://blog.naver.com/xsuntel/220055618271)
 
 ## Blog
@@ -11,9 +11,9 @@
 * Kakao
 
 ## GitHub
-
-* [xsuntel/symfony-scripts](https://github.com/xsuntel/symfony-scripts)
+* Project 
+  * [xsuntel/symfony-scripts](https://github.com/xsuntel/symfony-scripts)
 
 ## YouTube
-
-* [XSUN.TV](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
+* Video
+  * [XSUN.TV](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)

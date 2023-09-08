@@ -1,12 +1,12 @@
 ## Public Cloud
 
-* AWS (Amazon Web Services)
+### Amazon Web Services
     * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
     * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 
 ## Project
 
-* Application
+### Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [SymfonyCasts](https://symfonycasts.com/)
         * [백엔드 프로그래밍을 위한 PHP & MySQL](https://product.kyobobook.co.kr/detail/S000201400072)
         * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)
@@ -14,13 +14,13 @@
     * [Node](https://nodejs.org/)
         * [만들면서 이해하는 ECMAScript 6](https://product.kyobobook.co.kr/detail/S000001870192)
         * [자바스크립트 & 제이쿼리](https://product.kyobobook.co.kr/detail/S000001875040)
-* Cache
+### Cache
     * [Redis](https://redis.io/)
         * [빅데이터 저장 및 분석을 위한 NoSQL & Redis](https://product.kyobobook.co.kr/detail/S000001594159)
-* Database
+### Database
     * [PostgreSQL](https://www.mysql.com/docs/)
         * [모두를 위한 PostgreSQL](https://product.kyobobook.co.kr/detail/S000001842173)
-* Server
+### Server
     * [Nginx](https://nginx.org/en/download.html)
         * [Nginx HTTP 서버](https://product.kyobobook.co.kr/detail/S000001804909)
 
@@ -29,7 +29,7 @@
             * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
             * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
 
-* Tools 
+### Tools 
     * Docker
         * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
             * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
@@ -39,7 +39,8 @@
     * [StarUML](https://staruml.io/)
 
 ## Services
-* API
+
+### API
     * Google
         * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)
         * [Search Console](https://search.google.com/search-console/about)

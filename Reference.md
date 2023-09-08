@@ -7,7 +7,7 @@
 
 ## Project
 
-### Application
+### App
 * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [SymfonyCasts](https://symfonycasts.com/)
     * [백엔드 프로그래밍을 위한 PHP & MySQL](https://product.kyobobook.co.kr/detail/S000201400072)
     * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)

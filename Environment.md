@@ -8,12 +8,12 @@
     - Memory : 16 GB
     - Disk   : 512 GB
 * Software
-    * Docker 
+    * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
         - Disk   : 64 GB
-    * VMs
+    * Parallels          (VMs - Ubuntu)
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB

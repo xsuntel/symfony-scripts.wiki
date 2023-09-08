@@ -21,7 +21,7 @@
 
 ## Prod Environment
 
-### AWS (Amazon Web Services)
+### Amazon Web Services
 
 #### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD

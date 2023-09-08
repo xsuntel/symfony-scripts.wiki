@@ -1,3 +1,9 @@
+## Public Cloud
+
+* AWS (Amazon Web Services)
+    * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+    * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+
 ## Web Application
 
 ### Project
@@ -29,16 +35,13 @@
     * Docker
         * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
             * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
+    * [PhpStorm](https://www.jetbrains.com/phpstorm)
+    * [Parallels](https://www.parallels.com)
+    * [SecureCRT](https://www.vandyke.com/products/securecrt/)
+    * [StarUML](https://staruml.io/)
 
-
-## Scripts
-
-* AWS (Amazon Web Services)
-    * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
-    * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
-
-## Service
-* Webmaster
+## Services
+* API
     * Google
         * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)
         * [Search Console](https://search.google.com/search-console/about)
@@ -47,11 +50,4 @@
         * [Search Advisor](https://searchadvisor.naver.com)
     * Kakao
         * [API Console](https://developers.kakao.com)
-
-## Tools
-
-* [StarUML](https://staruml.io/)
-* [SecureCRT](https://www.vandyke.com/products/securecrt/)
-* [PhpStorm](https://www.jetbrains.com/phpstorm)
-* [Parallels](https://www.parallels.com)
 

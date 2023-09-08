@@ -1,4 +1,4 @@
-21C 창의성이 경쟁력이다.
+[ XSUN ](http://www.xsun.tel) 21C 창의성이 경쟁력이다.
 
 ## Application
 * Web    - Public Data
@@ -8,7 +8,9 @@
 
 ## Blog
 * Naver
+  * [Blog](https://blog.naver.com/xsuntel) 
 * Kakao
+  * [Blog](https://blog.naver.com/xsuntel)
 
 ## GitHub
 * Project 

@@ -20,3 +20,23 @@
         - Disk   : 64 GB
 
 # Prod Environment
+
+## AWS (Amazon Web Services)
+
+### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+* Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
+* Database : PostgreSQL 14.8 - 40GB SSD
+* Networking : 
+  * Distribution-1
+  * LoadBalancer-1
+* Storage : bucket-1
+* DNS : 1
+
+### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+* Instance : 2
+* Database : 2
+* Networking : 
+  * Distribution-1
+  * LoadBalancer-1
+* Storage : bucket-1
+* DNS : 1

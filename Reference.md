@@ -1,6 +1,6 @@
-# Project
+# Web Application
 
-## System
+## Project
 
 * Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [SymfonyCasts](https://symfonycasts.com/)
@@ -19,6 +19,7 @@
 * Server
     * [Nginx](https://nginx.org/en/download.html)
         * [Nginx HTTP 서버](https://product.kyobobook.co.kr/detail/S000001804909)
+
 ## Scripts
 
 * AWS (Amazon Web Services)
@@ -32,7 +33,7 @@
         * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
         * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
 
-## Services
+## Service
 * Webmaster
     * Google
         * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)

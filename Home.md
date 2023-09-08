@@ -1,6 +1,6 @@
 [[ XSUN ]](http://www.xsun.tel) 21C 창의성이 경쟁력이다.
 
-## Application
+## App
 * Web    - Public Data
   * [XSUN.KR](https://xsun.kr)
 * Mobile - Public Data

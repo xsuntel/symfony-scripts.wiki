@@ -33,7 +33,7 @@
         * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
         * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
 
-### Tools 
+## Tools 
 * Docker
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
         * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
@@ -41,16 +41,4 @@
 * [Parallels](https://www.parallels.com)
 * [SecureCRT](https://www.vandyke.com/products/securecrt/)
 * [StarUML](https://staruml.io/)
-
-## Services
-
-### API
-* Google
-    * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)
-    * [Search Console](https://search.google.com/search-console/about)
-* Naver
-    * [API Console](https://developers.naver.com)
-    * [Search Advisor](https://searchadvisor.naver.com)
-* Kakao
-    * [API Console](https://developers.kakao.com)
 

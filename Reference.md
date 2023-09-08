@@ -4,9 +4,7 @@
     * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
     * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 
-## Web Application
-
-### Project
+## Project
 
 * Application
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [SymfonyCasts](https://symfonycasts.com/)

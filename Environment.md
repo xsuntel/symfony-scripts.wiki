@@ -1,8 +1,8 @@
-# Dev Environment
+## Dev Environment
 
-## Laptop
+### Laptop
 
-### MacOS - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+#### MacOS - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
 * Hardware
     - Core   : 8
     - Memory : 16 GB
@@ -19,11 +19,11 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-# Prod Environment
+## Prod Environment
 
-## AWS (Amazon Web Services)
+### AWS (Amazon Web Services)
 
-### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+#### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
 * Database : PostgreSQL 14.8 - 40GB SSD
 * Networking : 
@@ -32,7 +32,7 @@
 * Storage : bucket-1
 * DNS : 1
 
-### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+#### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 * Instance : 2
 * Database : 2
 * Networking : 

@@ -1,4 +1,4 @@
-[[ XSUN ]](http://www.xsun.tel) 21C 창의성이 경쟁력이다. - [Ryan Lim](https://www.linkedin.com/in/xsuntel/)
+[[ XSUN ]](http://www.xsun.tel) 21C 창의성이 경쟁력이다.
 
 ## App
 * Web    - Public Data

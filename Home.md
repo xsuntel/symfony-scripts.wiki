@@ -17,8 +17,9 @@
   * [Repositories](https://hub.docker.com/u/xsuntel)
 
 ## GitHub
-* Project 
-  * Repositories - [xsuntel/symfony-scripts](https://github.com/xsuntel/symfony-scripts)
+* Repositories 
+  * [xsuntel/symfony-scripts](https://github.com/xsuntel/symfony-scripts)
+  * [xsuntel/symfony-docs-korean](https://github.com/xsuntel/symfony-docs-korean)
 
 ## YouTube
 * Video

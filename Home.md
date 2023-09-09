@@ -1,26 +1,42 @@
-[[ XSUN ]](http://www.xsun.tel) 21C 창의성이 경쟁력이다.
+## Dev Environment
 
-## App
-* Web    - Public Data
-  * [XSUN.KR](https://xsun.kr)
-* Mobile - Public Data
-  * [한강공원](https://blog.naver.com/xsuntel/220055618271)
+### Laptop
 
-## Blog
-* Naver
-  * [Blog](https://blog.naver.com/xsuntel) 
-* Kakao
-  * [Tistory](https://xsuntel.tistory.com)
+#### MacOS - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+* Hardware
+    - Core   : 8
+    - Memory : 16 GB
+    - Disk   : 512 GB
+* Software
+    * Docker Desktop
+        - Core   : 6
+        - Memory : 6 GB
+        - Swap   : 2 GB
+        - Disk   : 64 GB
+    * Parallels          (VMs - Ubuntu)
+        - Core   : 6
+        - Memory : 6 GB
+        - Swap   : 2 GB
+        - Disk   : 64 GB
 
-## Docker
-* Hub
-  * [Repositories](https://hub.docker.com/u/xsuntel)
+## Prod Environment
 
-## GitHub
-* Repositories 
-  * [xsuntel/symfony-scripts](https://github.com/xsuntel/symfony-scripts)
-  * [xsuntel/symfony-docs-korean](https://github.com/xsuntel/symfony-docs-korean)
+### Amazon Web Services
 
-## YouTube
-* Video
-  * [XSUN.TV](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
+#### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+* Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
+* Database : PostgreSQL 14.8 - 40GB SSD
+* Networking : 
+  * Distribution-1
+  * LoadBalancer-1
+* Storage : bucket-1
+* DNS : 1
+
+#### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+* Instance : 2
+* Database : 2
+* Networking : 
+  * Distribution-1
+  * LoadBalancer-1
+* Storage : bucket-1
+* DNS : 1

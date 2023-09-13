@@ -5,7 +5,7 @@
 * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 
-## Project
+## Project for a full-stack developer
 
 ### API
 

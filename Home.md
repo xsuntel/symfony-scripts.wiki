@@ -2,8 +2,8 @@
 
 ### Laptop
 
-#### MacOS - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
-* Hardware
+#### MacOS 
+* Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 512 GB
@@ -14,6 +14,30 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
     * Parallels          (VMs - Ubuntu)
+        - Core   : 6
+        - Memory : 6 GB
+        - Swap   : 2 GB
+        - Disk   : 64 GB
+
+#### Linux - Ubuntu 23.04
+* Hardware - [LG Gram](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+    - Core   : 8
+    - Memory : 16 GB
+    - Disk   : 256 GB
+* Software
+    * Docker Desktop
+        - Core   : 6
+        - Memory : 6 GB
+        - Swap   : 2 GB
+        - Disk   : 64 GB
+
+#### Windows 11
+* Hardware - [LG Gram](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+    - Core   : 8
+    - Memory : 16 GB
+    - Disk   : 256 GB
+* Software
+    * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB

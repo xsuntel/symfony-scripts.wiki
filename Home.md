@@ -19,8 +19,8 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-#### Linux - Ubuntu 23.04
-* Hardware - [LG Gram](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+#### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
+* Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB
@@ -32,7 +32,7 @@
         - Disk   : 64 GB
 
 #### Windows 11
-* Hardware - [LG Gram](https://www.apple.com/kr/shop/buy-mac/macbook-air) 
+* Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB

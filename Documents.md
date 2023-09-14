@@ -10,6 +10,7 @@
 
 ## YouTube
 * Video
-  * [XSUN.TV](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
+  * [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g) : xsun.tv
 
-     * I am going to upload some video files related this project
+----
+I am going to upload some video files related this project

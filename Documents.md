@@ -1,3 +1,9 @@
+## App
+* XSUN.CO
+  * Private Data for Auto Trading 
+* XSUN.KR
+  * Public Data
+
 ## Blog
 * Naver
   * [Blog](https://blog.naver.com/xsuntel) 

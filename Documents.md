@@ -1,8 +1,8 @@
 ## App
-* XSUN.CO
-  * Private Data for Auto Trading 
-* XSUN.KR
-  * Public Data
+* Public Data
+  * [xsun.kr](https://xsun.kr)
+* Private Data
+  * [xsun.co.kr](https://xsun.co.kr) - Auto Trading 
 
 ## Blog
 * Naver

@@ -28,6 +28,7 @@
 * [Node](https://nodejs.org/)
     * [만들면서 이해하는 ECMAScript 6](https://product.kyobobook.co.kr/detail/S000001870192)
     * [자바스크립트 & 제이쿼리](https://product.kyobobook.co.kr/detail/S000001875040)
+    * [모던 자바스크립트 Deep Dive](https://product.kyobobook.co.kr/detail/S000001766445)
 
 ### Cache
 * [Redis](https://redis.io/)
@@ -45,6 +46,7 @@
     * [Ubuntu Desktop](https://ubuntu.com/desktop)
         * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
         * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
+        * [아트 오브 셸 원라이너 160제](https://product.kyobobook.co.kr/detail/S000201110713)
 
 ## Tools 
 * Design

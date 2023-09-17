@@ -47,17 +47,21 @@
         * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
 
 ## Tools 
-* [Bootstrap](https://getbootstrap.com)
-    * [Themes](https://themes.getbootstrap.com)
+* Design
+    * [Bootstrap](https://getbootstrap.com) - [Themes](https://themes.getbootstrap.com)
         * Corporate
             * [Front – Multipurpose Responsive Template](https://themes.getbootstrap.com/product/front-multipurpose-responsive-template/)
         * Dashboard
             * [Front – Admin & Dashboard Template](https://themes.getbootstrap.com/product/front-admin-dashboard-template/)
             * [Clever – Admin Dashboard Template](https://themes.getbootstrap.com/product/clever-admin-dashboard-template/)
+* UML 
+    * [StarUML](https://staruml.io/)
+* SSH Client
+    * [SecureCRT](https://www.vandyke.com/products/securecrt/)
+* IDE
+    * [PhpStorm](https://www.jetbrains.com/phpstorm)
 * Docker
     * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
         * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
-* [PhpStorm](https://www.jetbrains.com/phpstorm)
-* [Parallels](https://www.parallels.com)
-* [SecureCRT](https://www.vandyke.com/products/securecrt/)
-* [StarUML](https://staruml.io/)
+* MacOS
+    * [Parallels](https://www.parallels.com)

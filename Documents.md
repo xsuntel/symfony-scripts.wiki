@@ -2,7 +2,7 @@
 * Public Data
   * [xsun.kr](https://xsun.kr)
 * Private Data
-  * [xsun.co.kr](https://xsun.co.kr) - Auto Trading 
+  * [xsun.co.kr](https://xsun.co.kr) - auto trading 
 
 ## Blog
 * Naver

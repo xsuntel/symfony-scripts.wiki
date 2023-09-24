@@ -1,6 +1,6 @@
 # Project
 
-* Web Application
+* Web Application for public data
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)

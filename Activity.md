@@ -1,14 +1,10 @@
 ## App
 * Public Data
   * [xsun.kr](https://xsun.kr)
-* Private Data
-  * [xsun.co.kr](https://xsun.co.kr) 
 
 ## Blog
 * Naver
   * [Blog](https://blog.naver.com/xsuntel) 
-* Kakao
-  * [Tistory](https://xsuntel.tistory.com)
 
 ## YouTube
 * Video

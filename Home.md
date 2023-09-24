@@ -1,3 +1,17 @@
+# Project
+
+* Web Application
+
+  * App
+    * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/)
+    * [Node](https://nodejs.org/)
+  * Cache
+    * [Redis](https://redis.io/)
+  * Database
+    * [PostgreSQL](https://www.postgresql.org/)
+  * Server
+    * [Nginx](https://nginx.org/en/download.html)
+
 ## Dev Environment
 
 ### Laptop

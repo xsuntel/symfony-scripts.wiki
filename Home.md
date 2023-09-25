@@ -8,8 +8,7 @@
   * Cache
     * [Redis](https://redis.io/)
   * Database
-    * [PostgreSQL](https://www.postgresql.org/)
-      * [pgAdmin](https://www.pgadmin.org/)
+    * [PostgreSQL](https://www.postgresql.org/) - [pgAdmin](https://www.pgadmin.org/)
   * Server
     * [Nginx](https://nginx.org/en/download.html)
 

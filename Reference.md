@@ -1,11 +1,18 @@
-## Public Cloud
+## Environment
 
-### Amazon Web Services
+### Public Cloud
+
+#### Amazon Web Services
 
 * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 
-## Application
+## Platform
+
+### Linux - 
+
+
+## Project
 
 ### API
 

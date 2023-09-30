@@ -1,22 +1,10 @@
-# Project
+## Environment
 
-* Web Application for public data
+### Dev Environment
 
-  * App
-    * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)
-    * [Node](https://nodejs.org/)
-  * Cache
-    * [Redis](https://redis.io/)
-  * Database
-    * [PostgreSQL](https://www.postgresql.org/) - [pgAdmin](https://www.pgadmin.org/)
-  * Server
-    * [Nginx](https://nginx.org/en/download.html)
+#### Laptop
 
-## Dev Environment
-
-### Laptop
-
-#### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
+##### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
 * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
@@ -28,7 +16,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-#### MacOS 
+##### MacOS 
 * Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     - Core   : 8
     - Memory : 16 GB
@@ -45,7 +33,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-#### Windows 11
+##### Windows 11
 * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
@@ -57,11 +45,11 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-## Prod Environment
+### Prod Environment
 
-### Amazon Web Services
+#### Amazon Web Services
 
-#### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+##### [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
 * Database : PostgreSQL 14.8 - 40GB SSD
 * Networking : 
@@ -70,7 +58,7 @@
 * Storage : bucket-1
 * DNS : 1
 
-#### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+##### [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 * Instance : 2
 * Database : 2
 * Networking : 
@@ -78,3 +66,17 @@
   * LoadBalancer-1
 * Storage : bucket-1
 * DNS : 1
+
+## Project
+
+* Web Application for public data
+
+  * App
+    * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)
+    * [Node](https://nodejs.org/)
+  * Cache
+    * [Redis](https://redis.io/)
+  * Database
+    * [PostgreSQL](https://www.postgresql.org/) - [pgAdmin](https://www.pgadmin.org/)
+  * Server
+    * [Nginx](https://nginx.org/en/download.html)

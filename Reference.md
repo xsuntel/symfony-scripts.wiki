@@ -1,16 +1,18 @@
 ## Environment
 
-### Public Cloud
-
-#### Amazon Web Services
+### Amazon Web Services
 
 * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
 * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
 
 ## Platform
 
-### Linux - 
-
+### Linux
+* Ubuntu Desktop
+### MacOS
+* Docker Desktop
+### Windows  
+* Docker Desktop
 
 ## Project
 

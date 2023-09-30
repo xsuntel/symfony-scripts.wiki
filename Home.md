@@ -45,14 +45,14 @@
 ## Platform
 
 ### Linux
-  * Software
+  * Software for developing an application
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
         - Disk   : 64 GB
 ### MacOS
-  * Software
+  * Software for developing an application
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
@@ -64,7 +64,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 ### Windows
-  * Software
+  * Software for developing an application
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
@@ -83,7 +83,6 @@
 
     * Naver
       * [API Console](https://developers.naver.com)
-      * [Search Advisor](https://searchadvisor.naver.com)
 
     * Kakao
       * [API Console](https://developers.kakao.com)

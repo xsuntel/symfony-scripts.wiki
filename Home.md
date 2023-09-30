@@ -2,24 +2,24 @@
 
 ### Dev Environment
 
-#### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
-* Hardware - [LG Gram](https://www.lg.com/us/laptops) 
+* Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
+  * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB
-* Software
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-#### MacOS 
-* Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
+* MacOS 
+  * Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 512 GB
-* Software
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
@@ -31,12 +31,12 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-#### Windows 11
-* Hardware - [LG Gram](https://www.lg.com/us/laptops) 
+* Windows 11
+  * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB
-* Software
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
@@ -76,7 +76,7 @@
 
 ## Project
 
-### Public Data - [xsun.kr](https://xsun.kr)
+### App - Public Data : [xsun.kr](https://xsun.kr)
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)

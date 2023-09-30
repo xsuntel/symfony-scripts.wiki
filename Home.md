@@ -69,7 +69,7 @@
 
 ## Project
 
-### App for Public Data - [xsun.kr](https://xsun.kr)
+### Public Data - [xsun.kr](https://xsun.kr)
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)
@@ -80,8 +80,6 @@
     * [PostgreSQL](https://www.postgresql.org/) - [pgAdmin](https://www.pgadmin.org/)
   * Server
     * [Nginx](https://nginx.org/en/download.html)
-
-
 
 
 ### Blog

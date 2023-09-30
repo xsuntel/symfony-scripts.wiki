@@ -69,7 +69,7 @@
 
 ## Project
 
-* Web Application for public data
+### App for Public Data - [xsun.kr](https://xsun.kr)
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/)
@@ -80,3 +80,17 @@
     * [PostgreSQL](https://www.postgresql.org/) - [pgAdmin](https://www.pgadmin.org/)
   * Server
     * [Nginx](https://nginx.org/en/download.html)
+
+
+
+
+### Blog
+* Naver
+  * [Blog](https://blog.naver.com/xsuntel) 
+
+### YouTube
+* Video
+  * [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g) : xsun.tv
+
+----
+I am going to upload some video files related this project

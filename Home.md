@@ -2,9 +2,7 @@
 
 ### Dev Environment
 
-#### Laptop
-
-##### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
+#### Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
 * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
@@ -16,7 +14,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-##### MacOS 
+#### MacOS 
 * Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     - Core   : 8
     - Memory : 16 GB
@@ -33,7 +31,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 
-##### Windows 11
+#### Windows 11
 * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
@@ -66,6 +64,15 @@
   * LoadBalancer-1
 * Storage : bucket-1
 * DNS : 1
+
+## Platform
+
+### Linux
+
+### MacOS
+
+### Windows
+
 
 ## Project
 

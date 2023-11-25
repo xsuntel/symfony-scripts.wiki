@@ -89,7 +89,7 @@
       * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)
       * [디자인 패턴들 - GURU](https://refactoring.guru/ko/design-patterns) - [Design Patterns](https://designpatternsphp.readthedocs.io/en/latest/)
       * [쉽게 배워 바로 써먹는 디자인 패턴](https://product.kyobobook.co.kr/detail/S000001810304)
-      * [패턴을 활용한 리펙토링](https://product.kyobobook.co.kr/detail/S000001469867)
+      * [패턴을 활용한 리팩토링](https://product.kyobobook.co.kr/detail/S000001469867)
 
     * [Node](https://nodejs.org/)
 

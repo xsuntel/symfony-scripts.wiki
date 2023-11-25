@@ -76,21 +76,18 @@
 ### App - Public Data Service : [xsun.kr](https://xsun.kr)
 
   * API
-    * Google
-      * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr) - [Search Console](https://search.google.com/search-console/about)
+    * Google - [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr) - [Search Console](https://search.google.com/search-console/about)
 
-    * Naver
-      * [API Console](https://developers.naver.com)
+    * Naver - [API Console](https://developers.naver.com)
 
-    * Kakao
-      * [API Console](https://developers.kakao.com)
+    * Kakao - Console](https://developers.kakao.com)
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/) - [SymfonyCasts](https://symfonycasts.com/)
   
       * [백엔드 프로그래밍을 위한 PHP & MySQL](https://product.kyobobook.co.kr/detail/S000201400072)
       * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)
-      * [디자인 패턴들 - GURU](https://refactoring.guru/ko/design-patterns) 
+      * [디자인 패턴들 - GURU](https://refactoring.guru/ko/design-patterns) - [Design Patterns](https://designpatternsphp.readthedocs.io/en/latest/)
       * [쉽게 배워 바로 써먹는 디자인 패턴](https://product.kyobobook.co.kr/detail/S000001810304)
  
 

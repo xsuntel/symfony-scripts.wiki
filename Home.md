@@ -135,6 +135,7 @@
       * [StarUML](https://staruml.io/)
     * MacOS
       * [Parallels](https://www.parallels.com)
+      * [VMWare](https://www.vmware.com/kr/products/workstation-player.html)
 
 ## Reference
 

@@ -73,13 +73,11 @@
 
 ## Project
 
-### App - Public Data : [xsun.kr](https://xsun.kr)
-
+### App - Public Data Service : [xsun.kr](https://xsun.kr)
 
   * API
     * Google
-      * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr)
-      * [Search Console](https://search.google.com/search-console/about)
+      * [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr) - [Search Console](https://search.google.com/search-console/about)
 
     * Naver
       * [API Console](https://developers.naver.com)
@@ -144,5 +142,3 @@
 
 ### YouTube
 * Video : [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
-----
-I am going to upload some video files related this project

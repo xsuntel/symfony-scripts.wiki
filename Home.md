@@ -45,14 +45,14 @@
 ## Platform
 
 ### Linux
-  * Software for developing an application
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
         - Disk   : 64 GB
 ### MacOS
-  * Software for developing an application
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
@@ -64,7 +64,7 @@
         - Swap   : 2 GB
         - Disk   : 64 GB
 ### Windows
-  * Software for developing an application
+  * Software
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB

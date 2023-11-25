@@ -90,8 +90,9 @@
   
       * [백엔드 프로그래밍을 위한 PHP & MySQL](https://product.kyobobook.co.kr/detail/S000201400072)
       * [PHP 7 예비학교](https://product.kyobobook.co.kr/detail/S000001792542)
+      * [디자인 패턴들 - GURU](https://refactoring.guru/ko/design-patterns) 
       * [쉽게 배워 바로 써먹는 디자인 패턴](https://product.kyobobook.co.kr/detail/S000001810304)
-      * [디자인 패턴들 - GURU](https://refactoring.guru/ko/design-patterns)
+ 
 
     * [Node](https://nodejs.org/)
 

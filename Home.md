@@ -80,7 +80,7 @@
 
     * Naver - [API Console](https://developers.naver.com)
 
-    * Kakao - Console](https://developers.kakao.com)
+    * Kakao - [API Console](https://developers.kakao.com)
 
   * App
     * [PHP](https://php.net/) - [Symfony Framework](https://symfony.com/) - [API Platform](https://api-platform.com/) - [SymfonyCasts](https://symfonycasts.com/)

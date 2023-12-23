@@ -123,13 +123,11 @@
         * [Clever – Admin Dashboard Template](https://themes.getbootstrap.com/product/clever-admin-dashboard-template/)
 
     * SSH Client : [SecureCRT](https://www.vandyke.com/products/securecrt/)
-    * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-      * [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
+    * [Docker Desktop](https://www.docker.com/products/docker-desktop/) : [도커, 컨테이너 빌드업](https://product.kyobobook.co.kr/detail/S000001952232)
     * IDE : PhpStorm](https://www.jetbrains.com/phpstorm)
     * UML : [StarUML](https://staruml.io/)
     * MacOS
-      * [Parallels](https://www.parallels.com)
-      * [VMWare](https://www.vmware.com/kr/products/workstation-player.html)
+      * VM : [Parallels](https://www.parallels.com), [VMWare](https://www.vmware.com/kr/products/workstation-player.html)
 
 ## Reference
 

@@ -51,6 +51,12 @@
         - Memory : 6 GB
         - Swap   : 2 GB
         - Disk   : 64 GB
+
+  * [Ubuntu Desktop](https://ubuntu.com/desktop)
+    * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
+    * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
+    * [아트 오브 셸 원라이너 160제](https://product.kyobobook.co.kr/detail/S000201110713)
+
 ### MacOS
   * Software
     * Docker Desktop
@@ -110,11 +116,6 @@
     * [Nginx](https://nginx.org/en/download.html)
       * [Nginx HTTP 서버](https://product.kyobobook.co.kr/detail/S000001804909)
 
-    * Linux
-      * [Ubuntu Desktop](https://ubuntu.com/desktop)
-        * [우분투 리눅스](https://product.kyobobook.co.kr/detail/S000061352063)
-        * [처음 배우는 셸 스크립트](https://product.kyobobook.co.kr/detail/S000001810353)
-        * [아트 오브 셸 원라이너 160제](https://product.kyobobook.co.kr/detail/S000201110713)
   * Tools
     * [Bootstrap](https://getbootstrap.com) - [Themes](https://themes.getbootstrap.com)
       * Corporate

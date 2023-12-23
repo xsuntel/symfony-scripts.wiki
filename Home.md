@@ -103,9 +103,10 @@
       * [모던 자바스크립트 Deep Dive](https://product.kyobobook.co.kr/detail/S000001766445)
 
     * UI
+      * [Tailwind CSS](https://tailwindcss.com/) - Themes : [flowbite](https://flowbite.com)
       * [Bootstrap](https://getbootstrap.com) - [Themes](https://themes.getbootstrap.com)
         * Corporate : [Front – Multipurpose Responsive Template](https://themes.getbootstrap.com/product/front-multipurpose-responsive-template/)
-        * Dashboard : [Front – Admin & Dashboard Template](https://themes.getbootstrap.com/product/front-admin-dashboard-template/),[Clever – Admin Dashboard Template](https://themes.getbootstrap.com/product/clever-admin-dashboard-template/)
+        * Dashboard : [Front – Admin & Dashboard Template](https://themes.getbootstrap.com/product/front-admin-dashboard-template/), [Clever – Admin Dashboard Template](https://themes.getbootstrap.com/product/clever-admin-dashboard-template/)
 
   * Cache
     * [Redis](https://redis.io/)

@@ -79,7 +79,7 @@
 
 ## Project
 
-### App - Public Data Service : [xsun.kr](https://xsun.kr)
+### App
 
   * API
     * Google - [API Console](https://console.cloud.google.com/apis/dashboard?hl=ko&project=xsun-kr) - [Search Console](https://search.google.com/search-console/about)

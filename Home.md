@@ -44,7 +44,7 @@
 
 ## Platform
 
-### Linux / MacOS
+### MacOS
   * Docker
     * Docker Desktop
         - Core   : 6
@@ -53,7 +53,7 @@
         - Disk   : 128 GB
 
   * VM
-    * Ubuntu
+    * Ubuntu  (Parallels, VMware)
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB

@@ -44,33 +44,20 @@
 
 ## Platform
 
-### Linux
-  * Software
+### Linux / MacOS
+  * Docker
     * Docker Desktop
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
-        - Disk   : 64 GB
+        - Disk   : 128 GB
 
-### MacOS
-  * Software
-    * Docker Desktop
+  * VM
+    * Ubuntu
         - Core   : 6
         - Memory : 6 GB
         - Swap   : 2 GB
-        - Disk   : 64 GB
-    * Parallels          (VMs - Ubuntu)
-        - Core   : 6
-        - Memory : 6 GB
-        - Swap   : 2 GB
-        - Disk   : 64 GB
-### Windows
-  * Software
-    * Docker Desktop
-        - Core   : 6
-        - Memory : 6 GB
-        - Swap   : 2 GB
-        - Disk   : 64 GB
+        - Disk   : 128 GB
 
 ## Project
 

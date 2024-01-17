@@ -115,7 +115,7 @@
 ## Reference
 
 ### Blog
-* Naver : [Blog](https://blog.naver.com/xsuntel) 
+* Google : [Blog](https://xsuntel.blogspot.com) 
 
 ### YouTube
-* Video : [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
+* Google : [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)

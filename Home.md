@@ -115,7 +115,7 @@
 ## Reference
 
 ### Blog
-* [Blogget](https://xsuntel.blogspot.com) 
+* [Blogger](https://xsuntel.blogspot.com) 
 
 ### YouTube
 * [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)

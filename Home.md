@@ -115,8 +115,24 @@
 
 ## Reference
 
-### Blog
-* [Blogger](https://xsuntel.blogspot.com) 
+* App
+  * PHP                   - [Documents](https://php.net)
+    * Design Patterns     - [Manual](https://designpatternsphp.readthedocs.io/en/latest/)
+    * PHPUnit             - [Manual](https://docs.phpunit.de/en/9.6/index.html#)
+    * XDebug              - [Manual](https://xdebug.org)
+  * Symfony               - [Documents](https://symfony.com)
+    * [SymfonyCasts](https://symfonycasts.com)
+  * Themes
+    * Flowbite            - [Download](https://flowbite.com/)
 
-### YouTube
-* [Channel](https://www.youtube.com/channel/UClkqiWT2LnTx7jfU47T7m3g)
+* Tools
+  * Diagrams
+    * Draw.io             - [Download](https://drawio.com/)
+  * Git
+    * GitHub              - [Download](https://github.com)
+  * IDE
+    * PhpStorm            - [Download](https://www.jetbrains.com/phpstorm)
+  * SSH Client
+    * SecureCRT           - [Download](https://www.vandyke.com/products/securecrt/)
+  * Web Browser
+    * Firefox             - [Download](https://www.mozilla.org)

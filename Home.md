@@ -22,7 +22,7 @@
 
 ## Prod Environment
 
-### Platform
+### Public Cloud
 
 * Amazon Web Services
 

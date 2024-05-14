@@ -72,26 +72,14 @@
   * Themes
     * Flowbite            - [Download](https://flowbite.com/)
 
-* Tools
-  * Diagrams
-    * Draw.io             - [Download](https://drawio.com/)
-  * Git
-    * GitHub              - [Download](https://github.com)
-  * IDE
-    * PhpStorm            - [Download](https://www.jetbrains.com/phpstorm)
-  * SSH Client
-    * SecureCRT           - [Download](https://www.vandyke.com/products/securecrt/)
-  * Web Browser
-    * Firefox             - [Download](https://www.mozilla.org)
-
-
 
 ### Tools
-
+* Diagrams
+  * Draw.io               - [Download](https://drawio.com/)
 * Git
-  * GitHub                - [Wiki](https://github.com/xsuntel/symfony-scripts/wiki)
+  * GitHub                - [Download](https://github.com)
 * IDE
-  * PhpStorm              - [Deployment](https://ap-northeast-2.console.aws.amazon.com/codesuite/codecommit/repositories/me/browse/refs/heads/main/--/tools/ide/phpstorm/Abstract.md?region=ap-northeast-2)
+  * PhpStorm              - [Download](https://www.jetbrains.com/phpstorm)
   * VSCode
 * Web browser
-  * Firefox               - [Environment](https://ap-northeast-2.console.aws.amazon.com/codesuite/codecommit/repositories/kr/browse/refs/heads/main/--/tools/webbrowser/firefox/Abstract.md?region=ap-northeast-2)
+  * Firefox               - [Download](https://www.mozilla.org)

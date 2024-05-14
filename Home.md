@@ -55,24 +55,13 @@
 
 ## Reference
 
-* App
-  * PHP                   - [Documents](https://php.net)
-    * Design Patterns     - [Manual](https://designpatternsphp.readthedocs.io/en/latest/)
-    * PHPUnit             - [Manual](https://docs.phpunit.de/en/9.6/index.html#)
-    * XDebug              - [Manual](https://xdebug.org)
-  * Symfony               - [Documents](https://symfony.com)
-    * [SymfonyCasts](https://symfonycasts.com)
-  * Themes
-    * Flowbite            - [Download](https://flowbite.com/)
-
-
-### Tools
-* Diagrams
-  * Draw.io               - [Download](https://drawio.com/)
-* Git
-  * GitHub                - [Download](https://github.com)
-* IDE
-  * PhpStorm              - [Download](https://www.jetbrains.com/phpstorm)
-  * VSCode
-* Web browser
-  * Firefox               - [Download](https://www.mozilla.org)
+* Tools
+  * Diagrams
+    * Draw.io               - [Download](https://drawio.com/)
+  * Git
+    * GitHub                - [Download](https://github.com)
+  * IDE
+    * PhpStorm              - [Download](https://www.jetbrains.com/phpstorm)
+    * VSCode                - [Download](https://code.visualstudio.com/)
+  * Web browser
+    * Firefox               - [Download](https://www.mozilla.org)

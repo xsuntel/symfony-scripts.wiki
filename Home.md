@@ -1,6 +1,6 @@
-## Environment
+## Dev Environment
 
-### Dev Environment
+### Platform
 
 * Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
@@ -20,7 +20,9 @@
     - Memory : 16 GB
     - Disk   : 256 GB
 
-### Prod Environment
+## Prod Environment
+
+### Platform
 
 * Amazon Web Services
 

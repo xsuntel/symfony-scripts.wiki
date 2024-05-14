@@ -2,7 +2,7 @@
 
 ### Platform
 
-* Linux - [Ubuntu 23.04](https://ubuntu.com/download/desktop)
+* Linux - [Ubuntu Desktop](https://ubuntu.com/download/desktop)
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
@@ -13,12 +13,21 @@
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 512 GB
-
+  * Software - Docker Desktop / VMWare
+    - Core   : 6
+    - Memory : 6 GB
+    - Swap   : 2 GB
+    - Disk   : 128 GB
 * Windows 11
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB
+  * Software - Docker Desktop / VMWare
+    - Core   : 6
+    - Memory : 6 GB
+    - Swap   : 2 GB
+    - Disk   : 128 GB
 
 ## Prod Environment
 
@@ -43,24 +52,6 @@
       * LoadBalancer-1
     * Storage : bucket-1
     * DNS : 1
-
-## Platform
-
-### MacOS
-  * Docker
-    * Docker Desktop
-        - Core   : 6
-        - Memory : 6 GB
-        - Swap   : 2 GB
-        - Disk   : 128 GB
-
-  * VM
-    * Ubuntu  (Parallels, VMware)
-        - Core   : 6
-        - Memory : 6 GB
-        - Swap   : 2 GB
-        - Disk   : 128 GB
-
 
 ## Reference
 

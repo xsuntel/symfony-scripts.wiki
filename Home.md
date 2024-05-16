@@ -52,18 +52,3 @@
       * LoadBalancer-1
     * Storage : bucket-1
     * DNS : 1
-
-## Reference
-
-* Tools
-  * Container
-    * Docker Desktop        - [Download](https://www.docker.com/products/docker-desktop/)
-  * Diagrams
-    * Draw.io               - [Download](https://drawio.com/)
-  * Git
-    * GitHub                - [Download](https://github.com)
-  * IDE
-    * PhpStorm              - [Download](https://www.jetbrains.com/phpstorm)
-    * VSCode                - [Download](https://code.visualstudio.com/)
-  * Web browser
-    * Firefox               - [Download](https://www.mozilla.org)

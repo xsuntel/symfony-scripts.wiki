@@ -1,6 +1,28 @@
 ## Dev Environment
 
-### Platform
+### Public Cloud
+
+* Amazon Web Services
+
+  * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
+    * Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
+    * Database : PostgreSQL 14.8 - 40GB SSD
+    * Networking : 
+      * Distribution-1
+      * LoadBalancer-1
+    * Storage : bucket-1
+    * DNS : 1
+
+  * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
+    * Instance : 2
+    * Database : 2
+    * Networking : 
+      * Distribution-1
+      * LoadBalancer-1
+    * Storage : bucket-1
+    * DNS : 1
+
+### Compute - Platform
 
 * Linux - [Ubuntu Desktop](https://ubuntu.com/download/desktop)
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
@@ -28,27 +50,3 @@
     - Memory : 6 GB
     - Swap   : 2 GB
     - Disk   : 128 GB
-
-## Prod Environment
-
-### Public Cloud
-
-* Amazon Web Services
-
-  * [Lightsail](https://lightsail.aws.amazon.com/ls/webapp/home/instances)
-    * Instance : Ubuntu - 2GBRAM, 2 vCPU, 60GB SSD
-    * Database : PostgreSQL 14.8 - 40GB SSD
-    * Networking : 
-      * Distribution-1
-      * LoadBalancer-1
-    * Storage : bucket-1
-    * DNS : 1
-
-  * [Elastic Beanstalk](https://aws.amazon.com/ko/elasticbeanstalk)
-    * Instance : 2
-    * Database : 2
-    * Networking : 
-      * Distribution-1
-      * LoadBalancer-1
-    * Storage : bucket-1
-    * DNS : 1

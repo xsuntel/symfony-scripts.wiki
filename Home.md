@@ -25,7 +25,7 @@
 ## Platform - Compute
 
 * Linux - [Ubuntu Desktop](https://ubuntu.com/download/desktop)
-  * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
+  * Hardware
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB

@@ -34,19 +34,20 @@
   * Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
     - Core   : 8
     - Memory : 16 GB
-    - Disk   : 512 GB
-  * Software - Docker Desktop / VMWare
-    - Core   : 6
+    - Disk   : 256 GB
+  * Software - Docker Desktop
+    - Core   : 4
     - Memory : 6 GB
     - Swap   : 2 GB
-    - Disk   : 128 GB
+    - Disk   : 64 GB
+
 * Windows 11
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 
     - Core   : 8
     - Memory : 16 GB
     - Disk   : 256 GB
-  * Software - Docker Desktop / VMWare
-    - Core   : 6
+  * Software - Docker Desktop
+    - Core   : 4
     - Memory : 6 GB
     - Swap   : 2 GB
-    - Disk   : 128 GB
+    - Disk   : 64 GB

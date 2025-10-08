@@ -32,7 +32,7 @@
 
 * MacOS 
   * Hardware - [Macbook Air 15](https://www.apple.com/kr/shop/buy-mac/macbook-air)
-    - Core   : 8
+    - Core   : 10
     - Memory : 16 GB
     - Disk   : 256 GB
   * Software - Docker Desktop

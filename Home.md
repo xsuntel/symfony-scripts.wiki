@@ -22,7 +22,7 @@
     * Storage : bucket-1
     * DNS : 1
 
-## Platform - Compute
+## Platform
 
 * Linux - [Ubuntu Desktop](https://ubuntu.com/download/desktop)
   * Hardware

@@ -22,7 +22,7 @@
     * Storage : bucket-1
     * DNS : 1
 
-### Compute - Platform
+## Platform - Compute
 
 * Linux - [Ubuntu Desktop](https://ubuntu.com/download/desktop)
   * Hardware - [LG Gram](https://www.lg.com/us/laptops) 

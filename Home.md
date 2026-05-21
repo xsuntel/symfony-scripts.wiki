@@ -1,3 +1,5 @@
+# Hardware
+
 ## Dev Environment
 
 ### Platform
